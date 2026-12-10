@@ -1,0 +1,9 @@
+project: savantenvs/distributed-llama
+target: model-header
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/model-header/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_model_header
+    libfuzzer: true
+    timeout: 10

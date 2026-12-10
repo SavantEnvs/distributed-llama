@@ -1,0 +1,9 @@
+project: savantenvs/distributed-llama
+target: chat-request
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/chat-request/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_chat_request
+    libfuzzer: true
+    timeout: 10

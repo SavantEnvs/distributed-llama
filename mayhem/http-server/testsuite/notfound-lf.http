@@ -1,0 +1,3 @@
+DELETE /nope HTTP/1.0
+X: y
+

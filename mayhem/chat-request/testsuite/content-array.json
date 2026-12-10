@@ -1,0 +1,1 @@
+{"messages": [{"role": "user", "content": [{"type": "text", "text": "hi"}, {"type": "input_text", "text": "there"}, "raw", {"text": "x"}]}], "stop": ["</s>", "<|eot_id|>"]}

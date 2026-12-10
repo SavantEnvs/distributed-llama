@@ -1,0 +1,9 @@
+project: savantenvs/distributed-llama
+target: http-server
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http-server/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_http_server
+    libfuzzer: true
+    timeout: 10

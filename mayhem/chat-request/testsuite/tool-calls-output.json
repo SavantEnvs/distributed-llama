@@ -1,0 +1,1 @@
+{"tool_calls": [{"name": "f", "arguments": "{}"}, {"function": {"name": "g", "arguments": {"a": 1}}}], "messages": [{"role": "user", "content": {"type": "text", "text": "openclaw"}}], "tool_choice": "required"}

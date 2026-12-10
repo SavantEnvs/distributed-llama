@@ -1,0 +1,9 @@
+project: savantenvs/distributed-llama
+target: tokenizer-file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tokenizer-file/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_tokenizer_file
+    libfuzzer: true
+    timeout: 10

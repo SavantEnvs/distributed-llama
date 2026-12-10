@@ -1,0 +1,9 @@
+project: savantenvs/distributed-llama
+target: worker-protocol
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/worker-protocol/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_worker_protocol
+    libfuzzer: true
+    timeout: 10
